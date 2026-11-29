@@ -7,12 +7,12 @@ appVersion: 2.5.1
 dependencies:
 - name: redis
   repository: oci://registry-1.docker.io/bitnamicharts
-  version: 28.3.16
+  version: 28.3.17
   condition: components.redis
 - name: common
   repository: oci://registry-1.docker.io/bitnamicharts
   version: 2.41.0
 - name: mariadb
-  version: 28.1.9
+  version: 28.1.10
   repository: oci://registry-1.docker.io/bitnamicharts
   condition: components.mariadb
