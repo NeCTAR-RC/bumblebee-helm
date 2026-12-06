@@ -1,12 +1,12 @@
 dependencies:
 - name: redis
   repository: oci://registry-1.docker.io/bitnamicharts
-  version: 28.3.17
+  version: 28.3.19
 - name: common
   repository: oci://registry-1.docker.io/bitnamicharts
   version: 2.41.0
 - name: mariadb
   repository: oci://registry-1.docker.io/bitnamicharts
-  version: 28.1.10
-digest: sha256:8b060320387c0cfaa15cb1155f7c040be9d2a051a5abeda5ca82988429006755
-generated: "2026-11-29T17:05:23.557003935Z"
+  version: 28.1.11
+digest: sha256:ed978a1d043e6c4525746a7cbaccb234ff857d59aa56448b588689af39bdf467
+generated: "2026-12-06T17:04:20.455241522Z"
