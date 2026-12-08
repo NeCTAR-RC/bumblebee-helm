@@ -7,7 +7,7 @@ appVersion: 2.5.1
 dependencies:
 - name: redis
   repository: oci://registry-1.docker.io/bitnamicharts
-  version: 28.3.19
+  version: 28.3.20
   condition: components.redis
 - name: common
   repository: oci://registry-1.docker.io/bitnamicharts
